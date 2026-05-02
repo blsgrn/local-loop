@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412777243211",
+    "project_id": "localloop-8a7f4",
+    "storage_bucket": "localloop-8a7f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412777243211:android:1119d9780c4ae0c21e23ce",
+        "android_client_info": {
+          "package_name": "com.example.local_loop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5dFeDj_a8iTvYz-W8RJvDtYJZYONxqGM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
